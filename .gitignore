@@ -1,0 +1,37 @@
+# Ignored files
+
+# Ignore video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# Ignore API keys and environment
+.env
+api_keys.json
+config_local.json
+credentials.json
+
+# Ignore output folders
+output/
+results/
+processed/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
